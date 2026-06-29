@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/JackBee2912/godocs/cmd"
+	"github.com/gotech-hub/godocs/cmd"
 )
 
 func main() {

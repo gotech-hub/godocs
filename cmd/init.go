@@ -6,9 +6,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/JackBee2912/godocs/internal/gpt"
-	"github.com/JackBee2912/godocs/internal/markdown"
-	"github.com/JackBee2912/godocs/internal/parser"
+	"github.com/gotech-hub/godocs/internal/gpt"
+	"github.com/gotech-hub/godocs/internal/markdown"
+	"github.com/gotech-hub/godocs/internal/parser"
 
 	"github.com/spf13/cobra"
 )

@@ -1,4 +1,4 @@
-module github.com/JackBee2912/godocs
+module github.com/gotech-hub/godocs
 
 go 1.23.2
 
